@@ -1,0 +1,30 @@
+{
+  "deck": "xda-latest",
+  "title": "XDA",
+  "timeout_s": 900,
+  "wrap": true,
+  "transition": "slide",
+  "cards": [
+    {
+      "id": "a1",
+      "type": "html",
+      "label": "I replaced my NAS with a mini PC",
+      "action": "open:https://www.xda-developers.com/",
+      "html": "<div class=\"safe\"><img class=\"thumb\" src=\"https://static1.xdaimages.com/wordpress/wp-content/uploads/wm/2024/01/beelink-ser6-max.jpg\"><div class=\"eyebrow\">XDA &middot; 1 of 3</div><div class=\"title\">I replaced my NAS with a mini PC and never looked back</div></div>"
+    },
+    {
+      "id": "a2",
+      "type": "html",
+      "label": "Proxmox tips",
+      "action": "open:https://www.xda-developers.com/",
+      "html": "<div class=\"safe\"><div class=\"eyebrow\">XDA &middot; 2 of 3</div><div class=\"rule\"></div><div class=\"title\">5 Proxmox settings I change on every new install</div><div class=\"body\">Self-hosting</div></div>"
+    },
+    {
+      "id": "a3",
+      "type": "html",
+      "label": "ESP32 projects",
+      "action": "open:https://www.xda-developers.com/",
+      "html": "<div class=\"safe\"><div class=\"eyebrow\">XDA &middot; 3 of 3</div><div class=\"rule\"></div><div class=\"title\">This $30 screen is the most useful thing on my desk</div><div class=\"body\">Smart Home</div></div>"
+    }
+  ]
+}

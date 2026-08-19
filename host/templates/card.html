@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  img { display: block; border: 0; }
+  html, body {
+    width: 360px; height: 360px;
+    overflow: hidden;
+    background: #000;
+    color: #fff;
+    font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  body { display: flex; align-items: center; justify-content: center; text-align: center; }
+
+  .safe {
+    width: 272px; height: 236px;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    gap: 9px;
+    overflow: hidden;
+  }
+
+  .eyebrow { font-size: 14px; letter-spacing: .14em; text-transform: uppercase;
+             color: #7d8899; font-weight: 600; }
+  .title   { font-size: 23px; line-height: 1.2; font-weight: 700;
+             display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;
+             overflow: hidden; }
+  .title.two { -webkit-line-clamp: 2; }
+  .thumb ~ .title { -webkit-line-clamp: 2; font-size: 21px; }
+  .body    { font-size: 17px; line-height: 1.35; color: #c3ccda;
+             display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical;
+             overflow: hidden; }
+  .huge    { font-size: 76px; font-weight: 700; line-height: 1; letter-spacing: -.02em; }
+  .unit    { font-size: 21px; color: #8d97a8; }
+  .thumb   { width: 272px; height: 118px; object-fit: cover; border-radius: 12px;
+             background: #12161d; }
+  .avatar  { width: 92px; height: 92px; object-fit: cover; border-radius: 50%;
+             background: #12161d; }
+  .rule    { width: 56px; height: 3px; background: #4fa3ff; border-radius: 2px; }
+  .row     { display: flex; align-items: center; justify-content: space-between;
+             width: 100%; font-size: 17px; }
+  .row + .row { border-top: 1px solid #1d232e; padding-top: 7px; margin-top: 7px; }
+  .dim     { color: #7d8899; }
+</style>
+__EXTRA_STYLE__
+</head>
+<body>
+__CONTENT__
+</body>
+</html>

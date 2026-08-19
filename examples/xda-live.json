@@ -1,0 +1,29 @@
+{
+  "deck": "xda-live",
+  "title": "XDA",
+  "timeout_s": 900,
+  "wrap": true,
+  "cards": [
+    {
+      "id": "a1",
+      "type": "html",
+      "label": "6 things you can connect to the USB port on your PlayStation 5",
+      "action": "open:https://www.xda-developers.com/6-things-you-can-connect-to-the-usb-port-on-your-playstation-5/",
+      "html": "<div class=\"safe\"><img class=\"thumb\" src=\"https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/05/ps5-running-spiderman.jpg\"><div class=\"eyebrow\">XDA &middot; 1 of 3</div><div class=\"title\">6 things you can connect to the USB port on your PlayStation 5</div></div>"
+    },
+    {
+      "id": "a2",
+      "type": "html",
+      "label": "I disabled Fast Startup because Windows never really shuts down, and that explains a lot of strange bugs",
+      "action": "open:https://www.xda-developers.com/windows-never-really-shuts-down-because-of-fast-startup/",
+      "html": "<div class=\"safe\"><img class=\"thumb\" src=\"https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/05/windows-11.jpg\"><div class=\"eyebrow\">XDA &middot; 2 of 3</div><div class=\"title\">I disabled Fast Startup because Windows never really shuts down, and that explains a lot of strange bugs</div></div>"
+    },
+    {
+      "id": "a3",
+      "type": "html",
+      "label": "This sideloaded Android Auto app is my favorite way to watch YouTube and browse the web in my car",
+      "action": "open:https://www.xda-developers.com/this-sideloaded-android-auto-app-my-favorite-way-watch-youtube-browse-the-web-in-my-car/",
+      "html": "<div class=\"safe\"><img class=\"thumb\" src=\"https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/08/xtream-player-youtube.jpg\"><div class=\"eyebrow\">XDA &middot; 3 of 3</div><div class=\"title\">This sideloaded Android Auto app is my favorite way to watch YouTube and browse the web in my car</div></div>"
+    }
+  ]
+}
