@@ -84,7 +84,3 @@ Built for the [Elecrow CrowPanel 1.46" HMI ESP32 Rotary Display](https://www.ele
 Limits are 10 cards per deck (each is a 360x360x16bpp sprite in PSRAM), 16 KB of deck JSON, 256 KB per image blob, and 64 cached blobs. `GET /health` reports the live values.
 
 Images are content-addressed, so pushing the same deck twice uploads nothing the second time and a repeated thumbnail survives across unrelated decks. The panel hashes each upload as it streams it to flash and refuses anything whose digest does not match the header, so a truncated upload can never reach the screen.
-
-## Licence
-
-MIT.

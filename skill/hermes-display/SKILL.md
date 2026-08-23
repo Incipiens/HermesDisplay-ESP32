@@ -8,7 +8,7 @@ platforms: [linux, macos]
 metadata:
   hermes:
     tags: [Display, Smart-Home, ESP32, Ambient, HMI]
-    homepage: https://github.com/AdamConwayIT/HermesDisplay
+    homepage: https://github.com/Incipiens/HermesDisplay
 prerequisites:
   commands: [python3]
 ---
@@ -108,8 +108,8 @@ opaque string handed back to you when the user presses the knob on that card).
 
 Pick the cheapest type that does the job.
 
-### `metric` — one number, drawn on the device
-No browser, no image upload, near-instant. Use for temperature, power draw,
+### `metric` — a single number drawn on the device
+No browser or image upload, near-instant. Use for temperature, power draw,
 counts, prices, anything that is one big number.
 
 ```json
@@ -227,5 +227,5 @@ HTML.
 
 ## Reference
 
-- `references/deck-schema.md` — every field, exhaustively
-- `references/card-html-guide.md` — worked HTML examples with previews
+- `references/deck-schema.md`: every field
+- `references/card-html-guide.md`: worked HTML examples with previews
